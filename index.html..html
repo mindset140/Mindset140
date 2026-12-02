@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>MINDSET 140 — Donne vie à tes projets</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d7ad52;--gold2:#f4d98d;--muted:#b9b4a8;--white:#f8f6f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090909ed;border-bottom:1px solid #ffffff14;backdrop-filter:blur(12px)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:2px;font-size:1.15rem}.brand span{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}nav a:hover{color:var(--gold)}
+.hero{padding:90px 0 75px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#6e501c38,transparent 58%)}
+.eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:3px;font-size:.75rem;font-weight:700}
+h1{font-size:clamp(2.6rem,8vw,5.8rem);line-height:.98;margin:18px 0;letter-spacing:-3px}
+h1 span,.gold{color:var(--gold)}.hero p{max-width:620px;margin:22px auto;color:var(--muted);font-size:1.08rem}
+.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:800;border:1px solid var(--gold);transition:.2s}
+.btn.primary{background:linear-gradient(135deg,var(--gold2),#b7862d);color:#15110a}.btn.secondary{color:var(--gold2)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font-size:clamp(1.8rem,5vw,2.7rem);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:linear-gradient(145deg,#191919,#101010);border:1px solid #ffffff16;border-radius:12px;padding:24px}
+.card .symbol{font-size:1.5rem;color:var(--gold)}.card h3{margin:10px 0 6px}.card p{color:var(--muted);margin:0}
+.price{font-size:1.9rem;font-weight:900;color:var(--gold2);margin:15px 0 5px}.price small{font-size:.85rem;color:var(--muted);font-weight:400}
+.featured{border-color:#b98b39;box-shadow:0 0 28px #b98b3918}
+.tag{display:inline-block;border:1px solid #9c762f;color:var(--gold2);border-radius:30px;padding:4px 10px;font-size:.72rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.aboutbox{background:linear-gradient(145deg,#241c0e,#111);border:1px solid #8e6a2c66;border-radius:14px;padding:30px}
+.aboutbox strong{font-size:2.4rem;color:var(--gold)}.about p{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{border-top:2px solid var(--gold);padding:18px;background:#121212;border-radius:0 0 10px 10px}.step b{color:var(--gold);font-size:1.3rem}
+.cta{text-align:center;background:radial-gradient(ellipse at center,#59401944,transparent 70%);border-top:1px solid #ffffff12;border-bottom:1px solid #ffffff12}
+footer{padding:28px 0;color:#8f8a80;font-size:.85rem;text-align:center}footer b{color:var(--gold)}
+.note{font-size:.8rem;color:#89847b;margin-top:14px}
+@media(max-width:760px){nav{gap:12px;font-size:.78rem}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{padding:70px 0 55px}}
+@media(max-width:480px){nav a:nth-child(2){display:none}.grid{grid-template-columns:1fr}.nav{height:62px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">MINDSET <span>140</span></a><nav><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Créativité • Ambition • Identité</div>
+<h1>TON PROJET.<br><span>NOTRE CRÉATIVITÉ.</span></h1>
+<p>Tu lances ton activité et tu veux une image qui marque les esprits ? MINDSET 140 t'accompagne avec des créations visuelles et des ressources pour avancer.</p>
+<div class="actions"><a class="btn primary" href="#tarifs">Découvrir les offres</a><a class="btn secondary" href="#contact">Passer commande</a></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Ce qu'on propose</div><h2>Des idées qui prennent forme.</h2><p>Des créations pensées pour donner une identité à ton activité.</p></div>
+<div class="grid">
+<article class="card"><div class="symbol">✦</div><h3>Flyers</h3><p>Présente tes produits, tes services et tes promotions avec un visuel clair et attractif.</p></article>
+<article class="card"><div class="symbol">◈</div><h3>Logos</h3><p>Une identité visuelle pour rendre ta marque reconnaissable.</p></article>
+<article class="card"><div class="symbol">▣</div><h3>Bannières</h3><p>Habille tes profils et tes pages avec une bannière professionnelle.</p></article>
+<article class="card"><div class="symbol">▤</div><h3>E-books</h3><p>Des ressources numériques pour apprendre, réfléchir et développer tes projets.</p></article>
+<article class="card"><div class="symbol">◎</div><h3>Pack visuel</h3><p>Associe plusieurs créations pour garder une image cohérente.</p></article>
+<article class="card"><div class="symbol">↗</div><h3>Accompagnement</h3><p>Une présentation simple de tes besoins pour définir la création adaptée.</p></article>
+</div></div></section>
+<section id="tarifs"><div class="wrap"><div class="section-head"><div class="eyebrow">Nos offres</div><h2>Des tarifs accessibles.</h2><p>Choisis la formule qui correspond à ton lancement.</p></div>
+<div class="grid">
+<article class="card"><h3>Flyer simple</h3><div class="price">10 €</div><p>Un flyer non animé.</p></article>
+<article class="card"><h3>Logo</h3><div class="price">5 €</div><p>Un logo pour ton activité.</p></article>
+<article class="card"><h3>Bannière</h3><div class="price">5 €</div><p>Une bannière pour tes réseaux.</p></article>
+<article class="card featured"><span class="tag">Offre combinée</span><h3>Flyer + logo</h3><div class="price">15 €</div><p>Deux créations pour commencer avec une identité cohérente.</p></article>
+<article class="card featured"><span class="tag">Pack complet</span><h3>Flyer + logo + bannière</h3><div class="price">20 €</div><p>Un ensemble visuel pour présenter ton activité.</p></article>
+<article class="card"><h3>E-book</h3><div class="price">15 €</div><p>Une ressource numérique pour progresser.</p></article>
+</div><p class="note">Les tarifs et le contenu final sont à confirmer avant chaque commande. Les délais sont convenus avec le client.</p>
+</div></section>
+<section id="apropos"><div class="wrap about"><div><div class="eyebrow">L'état d'esprit MINDSET 140</div><h2>Construis ton image.<br><span class="gold">Fais avancer tes idées.</span></h2><p>Notre objectif : aider les petits projets, créateurs et commerces à présenter leur activité avec des visuels accessibles. Chaque commande commence par comprendre ton idée et ce que tu souhaites communiquer.</p></div><div class="aboutbox"><strong>140</strong><h3>Une vision, de la discipline et de la créativité.</h3><p>Pas besoin d'attendre le moment parfait pour commencer. Fais le premier pas et construis la suite.</p></div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Comment ça marche ?</div><h2>Simple, en 3 étapes.</h2></div><div class="steps"><div class="step"><b>01</b><h3>Explique ton besoin</h3><p>Dis-nous ce que tu veux créer et présente ton activité.</p></div><div class="step"><b>02</b><h3>Valide les détails</h3><p>Confirme le tarif, le contenu et le délai avant le démarrage.</p></div><div class="step"><b>03</b><h3>Reçois ta création</h3><p>La livraison est organisée après validation de la commande.</p></div></div></div></section>
+<section id="contact" class="cta"><div class="wrap"><div class="eyebrow">On lance ton projet ?</div><h2>Prêt à passer à l'action ?</h2><p style="color:var(--muted)">Contacte MINDSET 140 pour présenter ton idée et demander un devis.</p><div class="actions"><a class="btn primary" href="https://wa.me/NUMERO_A_REMPLACER?text=Bonjour%20MINDSET%20140%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener">Commander sur WhatsApp</a><a class="btn secondary" href="https://www.tiktok.com/" target="_blank" rel="noopener">Voir TikTok</a></div><p class="note">Avant publication : remplace NUMERO_A_REMPLACER par ton numéro WhatsApp au format international, sans + ni espaces, et ajoute le lien de ton compte TikTok.</p></div></section>
+</main>
+<footer><div class="wrap">© 2026 <b>MINDSET 140</b> — Tous droits réservés.</div></footer>
+</body></html>
